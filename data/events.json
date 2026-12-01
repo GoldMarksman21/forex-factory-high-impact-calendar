@@ -409,18 +409,18 @@
     "country": "USD",
     "title": "ISM Manufacturing PMI",
     "start": "2026-12-01T15:00:00+00:00",
-    "forecast": "55.2",
+    "forecast": "55.0",
     "previous": "55.5",
-    "stamp": "20261129T141336Z"
+    "stamp": "20261201T235112Z"
   },
   "f495af620b608c3b3a1b@usd-high-impact": {
     "uid": "f495af620b608c3b3a1b@usd-high-impact",
     "country": "USD",
     "title": "JOLTS Job Openings",
     "start": "2026-12-01T15:00:00+00:00",
-    "forecast": "7.49M",
+    "forecast": "7.44M",
     "previous": "7.52M",
-    "stamp": "20261129T141336Z"
+    "stamp": "20261201T235112Z"
   },
   "58cc3e5cdddc5aec7d3e@usd-high-impact": {
     "uid": "58cc3e5cdddc5aec7d3e@usd-high-impact",
@@ -463,9 +463,9 @@
     "country": "USD",
     "title": "Prelim UoM Consumer Sentiment",
     "start": "2026-12-04T15:00:00+00:00",
-    "forecast": "53.1",
+    "forecast": "53.4",
     "previous": "51.0",
-    "stamp": "20261129T141336Z"
+    "stamp": "20261201T235112Z"
   },
   "04727cad93c5286fe3d0@usd-high-impact": {
     "uid": "04727cad93c5286fe3d0@usd-high-impact",
