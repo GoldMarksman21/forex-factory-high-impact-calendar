@@ -1,40 +1,4 @@
 {
-  "bf8acb5389a17408880f@usd-high-impact": {
-    "uid": "bf8acb5389a17408880f@usd-high-impact",
-    "country": "USD",
-    "title": "Flash Manufacturing PMI",
-    "start": "2026-10-23T13:45:00+00:00",
-    "forecast": "55.4",
-    "previous": "57.0",
-    "stamp": "20261021T054053Z"
-  },
-  "67d25308c6380638cc74@usd-high-impact": {
-    "uid": "67d25308c6380638cc74@usd-high-impact",
-    "country": "USD",
-    "title": "Flash Services PMI",
-    "start": "2026-10-23T13:45:00+00:00",
-    "forecast": "57.9",
-    "previous": "58.7",
-    "stamp": "20261022T054031Z"
-  },
-  "ab798a201693e5bf5b28@usd-high-impact": {
-    "uid": "ab798a201693e5bf5b28@usd-high-impact",
-    "country": "USD",
-    "title": "Revised UoM Consumer Sentiment",
-    "start": "2026-10-23T14:00:00+00:00",
-    "forecast": "46.3",
-    "previous": "46.3",
-    "stamp": "20261018T053849Z"
-  },
-  "746b7e53a40515876908@usd-high-impact": {
-    "uid": "746b7e53a40515876908@usd-high-impact",
-    "country": "USD",
-    "title": "Revised UoM Inflation Expectations",
-    "start": "2026-10-23T14:00:00+00:00",
-    "forecast": "",
-    "previous": "4.7%",
-    "stamp": "20261018T053849Z"
-  },
   "186f5a3c2dd0ceafe863@usd-high-impact": {
     "uid": "186f5a3c2dd0ceafe863@usd-high-impact",
     "country": "USD",
