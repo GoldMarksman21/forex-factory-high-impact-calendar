@@ -1,13 +1,4 @@
 {
-  "d822bd1349662791c8d6@usd-high-impact": {
-    "uid": "d822bd1349662791c8d6@usd-high-impact",
-    "country": "USD",
-    "title": "Employment Cost Index q/q",
-    "start": "2026-10-30T12:30:00+00:00",
-    "forecast": "0.8%",
-    "previous": "0.9%",
-    "stamp": "20261025T053932Z"
-  },
   "529b184d2fdcdc6a67cf@usd-high-impact": {
     "uid": "529b184d2fdcdc6a67cf@usd-high-impact",
     "country": "USD",
@@ -463,9 +454,9 @@
     "country": "USD",
     "title": "PPI m/m",
     "start": "2026-12-15T13:30:00+00:00",
-    "forecast": "-0.2%",
+    "forecast": "-0.1%",
     "previous": "0.3%",
-    "stamp": "20261213T195441Z"
+    "stamp": "20261214T223534Z"
   },
   "86832611574ba8a6f189@usd-high-impact": {
     "uid": "86832611574ba8a6f189@usd-high-impact",
@@ -490,9 +481,9 @@
     "country": "USD",
     "title": "Philly Fed Manufacturing Index",
     "start": "2026-12-17T13:30:00+00:00",
-    "forecast": "11.8",
+    "forecast": "12.3",
     "previous": "6.3",
-    "stamp": "20261213T195441Z"
+    "stamp": "20261214T223534Z"
   },
   "a83c0b281f81ef5f6499@usd-high-impact": {
     "uid": "a83c0b281f81ef5f6499@usd-high-impact",
