@@ -1,22 +1,4 @@
 {
-  "8d7a993d188f7fe8a546@usd-high-impact": {
-    "uid": "8d7a993d188f7fe8a546@usd-high-impact",
-    "country": "USD",
-    "title": "JOLTS Job Openings",
-    "start": "2026-11-03T15:00:00+00:00",
-    "forecast": "7.15M",
-    "previous": "7.08M",
-    "stamp": "20261103T055950Z"
-  },
-  "777aa50ad3e8588d6f8d@usd-high-impact": {
-    "uid": "777aa50ad3e8588d6f8d@usd-high-impact",
-    "country": "USD",
-    "title": "Congressional Elections",
-    "start": "2026-11-03T15:16:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T055149Z"
-  },
   "dac59eda60cefa1c523e@usd-high-impact": {
     "uid": "dac59eda60cefa1c523e@usd-high-impact",
     "country": "USD",
