@@ -421,5 +421,14 @@
     "forecast": "4.3%",
     "previous": "4.3%",
     "stamp": "20261220T104845Z"
+  },
+  "c99b0f9315c492ff5e75@usd-high-impact": {
+    "uid": "c99b0f9315c492ff5e75@usd-high-impact",
+    "country": "USD",
+    "title": "FOMC Meeting Minutes",
+    "start": "2026-12-30T19:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261227T114654Z"
   }
 }

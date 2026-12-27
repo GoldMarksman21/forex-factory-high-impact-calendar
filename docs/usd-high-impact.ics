@@ -469,4 +469,13 @@ DESCRIPTION:Forecast: 4.3%\nPrevious: 4.3%\nSource: Forex Factory\, https:/
  /www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:c99b0f9315c492ff5e75@usd-high-impact
+DTSTAMP:20261227T114654Z
+DTSTART:20261230T190000Z
+DTEND:20261230T191500Z
+SUMMARY:USD: FOMC Meeting Minutes
+DESCRIPTION:Source: Forex Factory\, https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
