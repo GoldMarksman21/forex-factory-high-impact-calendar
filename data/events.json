@@ -385,5 +385,14 @@
     "forecast": "",
     "previous": "",
     "stamp": "20261227T114654Z"
+  },
+  "b9bfbda93d87ada32499@usd-high-impact": {
+    "uid": "b9bfbda93d87ada32499@usd-high-impact",
+    "country": "USD",
+    "title": "President Trump Speaks",
+    "start": "2027-01-02T14:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20270102T121224Z"
   }
 }

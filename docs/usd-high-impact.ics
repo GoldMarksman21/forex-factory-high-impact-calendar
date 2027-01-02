@@ -428,4 +428,13 @@ SUMMARY:USD: FOMC Meeting Minutes
 DESCRIPTION:Source: Forex Factory\, https://www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:b9bfbda93d87ada32499@usd-high-impact
+DTSTAMP:20270102T121224Z
+DTSTART:20270102T140000Z
+DTEND:20270102T141500Z
+SUMMARY:USD: President Trump Speaks
+DESCRIPTION:Source: Forex Factory\, https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
